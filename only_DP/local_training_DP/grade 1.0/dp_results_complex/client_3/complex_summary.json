@@ -1,0 +1,37 @@
+[
+  {
+    "epsilon": 2,
+    "accuracy": 0.6436781609195402,
+    "avg_train_time": 0.047866501808166505,
+    "avg_cpu_mem_MB": 0.5059375,
+    "avg_gpu_mem_MB": 0.0
+  },
+  {
+    "epsilon": 4,
+    "accuracy": 0.6436781609195402,
+    "avg_train_time": 0.04592378139495849,
+    "avg_cpu_mem_MB": 0.37875,
+    "avg_gpu_mem_MB": 0.0
+  },
+  {
+    "epsilon": 6,
+    "accuracy": 0.6494252873563219,
+    "avg_train_time": 0.04395540237426758,
+    "avg_cpu_mem_MB": 0.3109375,
+    "avg_gpu_mem_MB": 0.0
+  },
+  {
+    "epsilon": 8,
+    "accuracy": 0.6408045977011494,
+    "avg_train_time": 0.06924306392669678,
+    "avg_cpu_mem_MB": 2.20625,
+    "avg_gpu_mem_MB": 0.0
+  },
+  {
+    "epsilon": 10,
+    "accuracy": 0.6494252873563219,
+    "avg_train_time": 0.057510848045349124,
+    "avg_cpu_mem_MB": 0.6546875,
+    "avg_gpu_mem_MB": 0.0
+  }
+]

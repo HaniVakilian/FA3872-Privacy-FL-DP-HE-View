@@ -1,0 +1,26 @@
+[
+  {
+    "epsilon": 10,
+    "final_test_accuracy": 0.7215189873417721,
+    "avg_train_time_s": 0.024484992027282715,
+    "avg_cpu_mem_MB": 0.0578125,
+    "avg_gpu_peak_MB": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 10,
+    "final_test_accuracy": 0.7468354430379747,
+    "avg_train_time_s": 0.024647045135498046,
+    "avg_cpu_mem_MB": 0.009375,
+    "avg_gpu_peak_MB": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 10,
+    "final_test_accuracy": 0.7658227848101266,
+    "avg_train_time_s": 0.024307799339294434,
+    "avg_cpu_mem_MB": 0.0,
+    "avg_gpu_peak_MB": 0.0,
+    "use_cuda": false
+  }
+]

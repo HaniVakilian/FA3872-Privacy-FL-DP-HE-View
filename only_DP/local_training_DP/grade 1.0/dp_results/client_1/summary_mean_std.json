@@ -1,0 +1,62 @@
+[
+  {
+    "epsilon": 2,
+    "final_test_accuracy_mean": 0.8211382113821138,
+    "final_test_accuracy_std": 0.030078554038513665,
+    "avg_train_time_s_mean": 0.02746769587198893,
+    "avg_train_time_s_std": 0.00434640646288719,
+    "avg_cpu_mem_MB_mean": 0.3932291666666667,
+    "avg_cpu_mem_MB_std": 0.6472642498350911,
+    "avg_gpu_peak_MB_mean": 0.0,
+    "avg_gpu_peak_MB_std": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 4,
+    "final_test_accuracy_mean": 0.8475609756097561,
+    "final_test_accuracy_std": 0.010561285412005359,
+    "avg_train_time_s_mean": 0.02472785313924154,
+    "avg_train_time_s_std": 8.429490185108683e-05,
+    "avg_cpu_mem_MB_mean": 0.0031249999999999997,
+    "avg_cpu_mem_MB_std": 0.0015624999999999999,
+    "avg_gpu_peak_MB_mean": 0.0,
+    "avg_gpu_peak_MB_std": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 6,
+    "final_test_accuracy_mean": 0.839430894308943,
+    "final_test_accuracy_std": 0.01960091618088001,
+    "avg_train_time_s_mean": 0.02493000825246175,
+    "avg_train_time_s_std": 2.1856070985293776e-05,
+    "avg_cpu_mem_MB_mean": 0.0010416666666666667,
+    "avg_cpu_mem_MB_std": 0.0018042195912175807,
+    "avg_gpu_peak_MB_mean": 0.0,
+    "avg_gpu_peak_MB_std": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 8,
+    "final_test_accuracy_mean": 0.8495934959349594,
+    "final_test_accuracy_std": 0.003520428470668453,
+    "avg_train_time_s_mean": 0.02507787545522054,
+    "avg_train_time_s_std": 0.00012288816418676388,
+    "avg_cpu_mem_MB_mean": 0.019791666666666666,
+    "avg_cpu_mem_MB_std": 0.0203325221832741,
+    "avg_gpu_peak_MB_mean": 0.0,
+    "avg_gpu_peak_MB_std": 0.0,
+    "use_cuda": false
+  },
+  {
+    "epsilon": 10,
+    "final_test_accuracy_mean": 0.8475609756097561,
+    "final_test_accuracy_std": 0.0060975609756097615,
+    "avg_train_time_s_mean": 0.025117293993631995,
+    "avg_train_time_s_std": 8.242615907166906e-05,
+    "avg_cpu_mem_MB_mean": 0.0031250000000000006,
+    "avg_cpu_mem_MB_std": 0.003125,
+    "avg_gpu_peak_MB_mean": 0.0,
+    "avg_gpu_peak_MB_std": 0.0,
+    "use_cuda": false
+  }
+]

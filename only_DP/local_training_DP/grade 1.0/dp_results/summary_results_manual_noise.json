@@ -1,0 +1,37 @@
+[
+    {
+        "epsilon": 2,
+        "noise_multiplier": 1.2,
+        "final_test_accuracy": 0.8109756097560976,
+        "avg_train_time": 0.02894759178161621,
+        "avg_memory_MB": 1.4078125
+    },
+    {
+        "epsilon": 4,
+        "noise_multiplier": 0.8,
+        "final_test_accuracy": 0.8170731707317073,
+        "avg_train_time": 0.024100470542907714,
+        "avg_memory_MB": 0.0640625
+    },
+    {
+        "epsilon": 6,
+        "noise_multiplier": 0.5,
+        "final_test_accuracy": 0.8292682926829268,
+        "avg_train_time": 0.02243807315826416,
+        "avg_memory_MB": 0.03125
+    },
+    {
+        "epsilon": 8,
+        "noise_multiplier": 0.3,
+        "final_test_accuracy": 0.8536585365853658,
+        "avg_train_time": 0.025011992454528807,
+        "avg_memory_MB": 0.025
+    },
+    {
+        "epsilon": 10,
+        "noise_multiplier": 0.1,
+        "final_test_accuracy": 0.7987804878048781,
+        "avg_train_time": 0.022622847557067872,
+        "avg_memory_MB": 0.025
+    }
+]

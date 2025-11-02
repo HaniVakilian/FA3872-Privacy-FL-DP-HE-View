@@ -1,0 +1,4 @@
+Client,Best Test Acc,Final Test Acc,Best Epoch,Total Train Time (s),Peak Memory (MB)
+1,0.86,0.86,10,0.109,292.75
+2,0.766,0.766,10,0.149,278.516
+3,0.764,0.764,10,0.239,288.766

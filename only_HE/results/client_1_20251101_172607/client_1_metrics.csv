@@ -1,0 +1,2 @@
+Round,Loss,TrainAcc,TestAcc,TrainTime,EncTime,DecTime,EncMemMB
+1,1.121689,0.701220,0.689024,0.1517,0.0100,0.0062,0.45
